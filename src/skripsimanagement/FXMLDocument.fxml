@@ -7,5 +7,4 @@
     <children>
         <Button text="Login" layoutX="150" layoutY="100" onAction="#handleButtonAction"/>
     </children>
-
 </AnchorPane>
