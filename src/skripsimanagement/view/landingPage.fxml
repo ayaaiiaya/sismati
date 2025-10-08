@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<AnchorPane xmlns="http://javafx.com/javafx/8.0.171"
+            xmlns:fx="http://javafx.com/fxml/1"
+            fx:controller="skripsimanagement.controller.LandingPageController"
+            prefWidth="800" prefHeight="500"
+            stylesheets="@/skripsimanagement/css/landing.css"
+            styleClass="root-pane">
+
+    <children>
+        <HBox spacing="30" alignment="CENTER" layoutX="50" layoutY="100">
+            <!-- Logo di kiri -->
+            <ImageView fitHeight="250" fitWidth="250" styleClass="logo">
+                <image>
+                    <Image url="@/skripsimanagement/assets/logo.png"/>
+                </image>
+            </ImageView>
+
+            <!-- Bagian kanan -->
+            <VBox spacing="20" alignment="CENTER_LEFT">
+                <Label text="Sistem Pengelolaan Skripsi" styleClass="title"/>
+                <Label text="Universitas Asa Indonesia" styleClass="subtitle"/>
+                
+                <HBox spacing="15">
+                    <Button text="Login" styleClass="btn-red" onAction="#handleMahasiswaLogin"/>
+                    <Button text="Sign in" styleClass="btn-blue" onAction="#handleMahasiswaRegister"/>
+                </HBox>
+            </VBox>
+        </HBox>
+    </children>
+</AnchorPane>
